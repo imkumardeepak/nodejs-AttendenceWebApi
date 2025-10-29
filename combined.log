@@ -1,0 +1,108 @@
+{"level":"info","message":"Server is running on http://localhost:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"error","message":"Error fetching data from database: Failed to connect to 192.168.10.12:1433 - B8470000:error:0A000102:SSL routines:ssl_choose_client_version:unsupported protocol:c:\\ws\\deps\\openssl\\openssl\\ssl\\statem\\statem_lib.c:1992:\n"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"error","message":"Error fetching data from database: Failed to connect to 192.168.10.12:1433 - B8470000:error:0A000102:SSL routines:ssl_choose_client_version:unsupported protocol:c:\\ws\\deps\\openssl\\openssl\\ssl\\statem\\statem_lib.c:1992:\n"}
+{"level":"info","message":"Server is running on http://localhost:3000"}
+{"level":"info","message":"Server is running on http://localhost:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Server is running on http://localhost:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"error","message":"Error fetching data from database: Failed to connect to 192.168.10.12:1433 - 20530000:error:0A000102:SSL routines:ssl_choose_client_version:unsupported protocol:c:\\ws\\deps\\openssl\\openssl\\ssl\\statem\\statem_lib.c:1992:\n"}
+{"level":"info","message":"Server is running on http://localhost:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"error","message":"Error fetching data from database: Failed to connect to 192.168.10.12:1433 - CC080000:error:0A000102:SSL routines:ssl_choose_client_version:unsupported protocol:c:\\ws\\deps\\openssl\\openssl\\ssl\\statem\\statem_lib.c:1992:\n"}
+{"level":"info","message":"Server is running on http://localhost:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 5 records from the database"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 7995 records from the database"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 7995 records from the database"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Request received for /attendance"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 24 records from the database"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/05/2025, To: 06/05/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 1 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Server is running on http://0.0.0.0:3000"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Shruti Kothekar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 26 records for Shruti Kothekar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 06/05/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 0 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 06/05/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 0 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Deepak Kumar, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 23 records for Deepak Kumar"}
+{"level":"info","message":"Request received for /attendance/report - Name: Pammi Gour, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 26 records for Pammi Gour"}
+{"level":"info","message":"Request received for /attendance/report - Name: NIRAJ TETE, From: 01/04/2025, To: 30/04/2025"}
+{"level":"info","message":"Connected to SQL Server"}
+{"level":"info","message":"Fetched 26 records for NIRAJ TETE"}
